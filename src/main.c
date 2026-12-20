@@ -40,8 +40,8 @@ static int simd_ok(void) {
 
 #include <time.h>
 
-/* The time of day as the program stores it. The branch y2038-bug makes this int32_t. */
-typedef int64_t stored_time;
+/* BUG on purpose: 32 bits overflow on 19 January 2038. */
+typedef int32_t stored_time;
 
 /* A date written by the program must not lie before 2026. */
 static int clock_ok(void) {
