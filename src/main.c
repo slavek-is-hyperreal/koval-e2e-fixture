@@ -35,7 +35,7 @@ static int simd_ok(void) {
     int same = r1 == r2;
     for (int i = 0; i < N; i++) same &= o1[i] == o2[i];
     printf("simd=%08x scalar=%08x %s\n", r1, r2, same ? "match" : "MISMATCH");
-    return same ? 0 : 1;
+    return same;
 }
 
 #include <time.h>
