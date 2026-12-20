@@ -1,0 +1,3 @@
+[time_travel]
+run = ["koval_e2e"]
+at = ["y2038", "y2038-after", "y2106"]
